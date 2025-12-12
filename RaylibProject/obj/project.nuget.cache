@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "CrS+vh6eCRU=",
+  "success": true,
+  "projectFilePath": "D:\\OneDrive - Politechnika Wroclawska\\PRACA-GIGANCI\\MOJE KURSY ROCZNE\\C#_01W\\24.Wstep-Raylib\\zaj\\RaylibProject\\RaylibProject.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Michcia\\.nuget\\packages\\raylib-cs\\7.0.2\\raylib-cs.7.0.2.nupkg.sha512",
+    "C:\\Users\\Michcia\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Michcia\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Michcia\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Michcia\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.22\\microsoft.netcore.app.host.win-x64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
